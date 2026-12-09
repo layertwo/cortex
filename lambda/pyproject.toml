@@ -8,7 +8,7 @@ dependencies = [
     "pydantic==2.14.4",
     "fastapi==0.166.0",
     "mangum==0.22.0",
-    "uvicorn[standard]==0.55.0",
+    "uvicorn[standard]==0.56.0",
     "structlog==26.1.0",
     "slowapi==0.1.10",
     "pyjwt[crypto]>=2.10,<3",
