@@ -27,7 +27,7 @@ dev = [
     "types-boto3==1.44.13",
     "hypothesis>=6.0.0",
     "httpx==0.28.1",
-    "datamodel-code-generator==0.110.0",
+    "datamodel-code-generator==0.111.0",
 ]
 
 [tool.pytest.ini_options]
