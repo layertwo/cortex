@@ -6,7 +6,7 @@ dependencies = [
     "boto3==1.44.13",
     "cryptography==50.0.2",
     "pydantic==2.14.4",
-    "fastapi==0.166.0",
+    "fastapi==0.168.0",
     "mangum==0.22.0",
     "uvicorn[standard]==0.55.0",
     "structlog==26.1.0",
