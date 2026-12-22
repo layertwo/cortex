@@ -4,7 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
     "boto3==1.44.13",
-    "cryptography==50.0.2",
+    "cryptography==51.0.1",
     "pydantic==2.14.4",
     "fastapi==0.166.0",
     "mangum==0.22.0",
